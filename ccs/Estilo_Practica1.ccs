@@ -1,0 +1,10 @@
+. ficha {
+    width: 400px;/*Ancho*/
+    width: 400px;/*Alto*/
+    border: 2px solid black(119, 0, 225);
+    position: relative;
+}
+width: 400px;/*Ancho*/
+    width: 400px;/*Alto*/
+    border: 2px solid black(119, 0, 225);
+    position: relative;

@@ -1,0 +1,11 @@
+. padre {
+    border: 3px solid blue;
+    padding: 20px;
+    width: 400px;
+    height: 400px;
+}
+
+. hijo {
+    width: 200px;
+    height 
+}
